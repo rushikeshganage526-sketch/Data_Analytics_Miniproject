@@ -1,0 +1,6 @@
+Model,Test Accuracy,CV Mean Accuracy
+Logistic Regression,97.05,96.99
+KNN,97.95,96.82
+Decision Tree,98.41,98.3
+Random Forest,99.32,99.49
+SVM,98.41,97.84
